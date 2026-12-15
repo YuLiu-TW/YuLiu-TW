@@ -21,7 +21,6 @@ Coordinated Uplink and Downlink Optimization for SWIPT-Enabled Cell-Free IIoT Sy
 
 ## Selected honors
 
-- Received five academic excellence awards at National Ilan University.
 - Proposed an AI assistant to help students wire breadboards. The idea won an excellence award in the concept category of a 2025 programming and AI competition.
 
 ## Open-source activity
