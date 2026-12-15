@@ -35,6 +35,4 @@ Coordinated Uplink and Downlink Optimization for SWIPT-Enabled Cell-Free IIoT Sy
 | [**NVIDIA Sionna RT**](https://github.com/NVlabs/sionna-rt) | [Reply to #86](https://github.com/NVlabs/sionna-rt/issues/86#issuecomment-7732729979) — Shared local CPU results for a proposed ray replay change. Path mismatches affected 47 of 76 test cases before the change and none afterward. | [![Posted](https://img.shields.io/badge/Posted-36679E?style=flat-square)](https://github.com/NVlabs/sionna-rt/issues/86#issuecomment-7732729979) |
 | [**NVIDIA Sionna RT**](https://github.com/NVlabs/sionna-rt) | [Reply to #88](https://github.com/NVlabs/sionna-rt/issues/88#issuecomment-7729510327) — Shared CPU and CUDA test results for a proposed change to the `f_utd` gradient approximation. All nine new regression tests passed on both backends. | [![Posted](https://img.shields.io/badge/Posted-36679E?style=flat-square)](https://github.com/NVlabs/sionna-rt/issues/88#issuecomment-7729510327) |
 
-<sub>AI-assisted development and testing.</sub>
-
 </details>
