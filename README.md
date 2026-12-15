@@ -22,17 +22,3 @@ Coordinated Uplink and Downlink Optimization for SWIPT-Enabled Cell-Free IIoT Sy
 ## Selected honors
 
 - Proposed an AI assistant to help students wire breadboards. The idea won an excellence award in the concept category of a 2025 programming and AI competition.
-
-## Open-source activity
-
-<details>
-<summary>1 pull request awaiting review · 1 bug report · 2 technical replies (December 2026)</summary>
-
-| Project | Contribution | Status |
-| --- | --- | :---: |
-| [**py3gpp**](https://github.com/catkira/py3gpp) | [PR #89](https://github.com/catkira/py3gpp/pull/89) — Proposed a 5G LDPC encoding fix for BG1 at `Zc = 104`. I verified that all three test cases matched MATLAB 5G Toolbox after the change. | [![In Review](https://img.shields.io/badge/In_Review-D39A25?style=flat-square)](https://github.com/catkira/py3gpp/pull/89) |
-| [**Arm CMSIS-DSP**](https://github.com/ARM-software/CMSIS-DSP) | [Bug report #397](https://github.com/ARM-software/CMSIS-DSP/issues/397) — Reported nonzero variance for 65,537 identical Q15 samples in generic C and on an emulated Cortex-M55. | [![Open](https://img.shields.io/badge/Open-21814A?style=flat-square)](https://github.com/ARM-software/CMSIS-DSP/issues/397) |
-| [**NVIDIA Sionna RT**](https://github.com/NVlabs/sionna-rt) | [Reply to #86](https://github.com/NVlabs/sionna-rt/issues/86#issuecomment-7732729979) — Shared local CPU results for a proposed ray replay change. Path mismatches affected 47 of 76 test cases before the change and none afterward. | [![Posted](https://img.shields.io/badge/Posted-36679E?style=flat-square)](https://github.com/NVlabs/sionna-rt/issues/86#issuecomment-7732729979) |
-| [**NVIDIA Sionna RT**](https://github.com/NVlabs/sionna-rt) | [Reply to #88](https://github.com/NVlabs/sionna-rt/issues/88#issuecomment-7729510327) — Shared CPU and CUDA test results for a proposed change to the `f_utd` gradient approximation. All nine new regression tests passed on both backends. | [![Posted](https://img.shields.io/badge/Posted-36679E?style=flat-square)](https://github.com/NVlabs/sionna-rt/issues/88#issuecomment-7729510327) |
-
-</details>
