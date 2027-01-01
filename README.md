@@ -1,6 +1,8 @@
 # Yu Liu · 劉宇
 
-I study electronic engineering at **National Ilan University** in Taiwan. My interests include wireless communications, digital signal processing and embedded systems.
+I am an incoming M.S. student in Communications Engineering at **National Tsing Hua University (NTHU)**.
+
+My research interests include wireless communications, digital signal processing, mathematical optimization, and efficient algorithms.
 
 ## Research
 
